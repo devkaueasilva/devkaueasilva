@@ -7,7 +7,7 @@ Degree in Systems Analysis and Development @ Universidade Católica Dom Bosco (U
 - **Data Analysis:** SQL, Pandas, Python
 
 **Spoken Languages:**
-Portuguese • English • French
+Portuguese, English, French
 
 **Connect with me:**
-[LinkedIn](https://www.linkedin.com/in/kau%C3%AA-almeida-26089342b/) | [Email](kaueasilva.dev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/kau%C3%AA-almeida-26089342b/) | [Email](mailto:kaueasilva.dev@gmail.com)
