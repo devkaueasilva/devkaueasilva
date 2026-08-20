@@ -1,16 +1,13 @@
-## Hi there 👋
+### I'm a Full Stack Developer and Data Analyst.
 
-<!--
-**devkaueasilva/devkaueasilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Degree in Systems Analysis and Development @ Universidade Católica Dom Bosco (UCDB)
 
-Here are some ideas to get you started:
+**Tech Stack:**
+- **Full Stack:** JavaScript, HTML, CSS, Java, Python, C/C++
+- **Data Analysis:** SQL, Pandas, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🌍 Spoken Languages:**
+Portuguese • English • French
+
+**📫 Connect with me:**
+[LinkedIn](https://www.linkedin.com/in/kau%C3%AA-almeida-26089342b/) | [Email](kaueasilva.dev@gmail.com)
